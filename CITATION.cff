@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Vui lòng sử dụng thông tin sau khi trích dẫn hồ sơ nghiên cứu."
+title: "Hồ sơ kiến nghị chính sách nghĩa vụ quân sự và nghĩa vụ tham gia Công an nhân dân"
+authors:
+  - alias: "Người kiến nghị"
+version: v1.0.0
+date-released: "2026-12-18"
+repository-code: https://github.com/elvisisvan/vietnam-conscription-policy
+url: https://github.com/elvisisvan/vietnam-conscription-policy/releases/tag/v1.0.0
+type: dataset
+abstract: >-
+  Hồ sơ nghiên cứu chính sách độc lập về nghĩa vụ quân sự và nghĩa vụ tham gia
+  Công an nhân dân tại Việt Nam, phân tích công bằng xã hội và khả năng thích ứng
+  với bối cảnh đương thời, đồng thời đề xuất nghiên cứu mô hình nghĩa vụ quốc gia
+  đa lĩnh vực.
+keywords:
+  - nghĩa vụ quân sự
+  - nghĩa vụ tham gia Công an nhân dân
+  - nghĩa vụ quốc gia
+  - chính sách công
+  - quốc phòng và an ninh
+  - công bằng xã hội
+  - Việt Nam
+license: CC-BY-4.0
+preferred-citation:
+  type: report
+  authors:
+    - alias: "Người kiến nghị"
+  title: "Hồ sơ kiến nghị chính sách nghĩa vụ quân sự và nghĩa vụ tham gia Công an nhân dân"
+  version: v1.0.0
+  year: 2026
+  date-released: "2026-12-18"
+  url: https://github.com/elvisisvan/vietnam-conscription-policy/releases/tag/v1.0.0
