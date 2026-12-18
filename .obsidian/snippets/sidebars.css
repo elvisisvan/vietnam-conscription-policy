@@ -1,0 +1,31 @@
+/* scuffed reposition of left sidebar to right side, fixed ribbon */
+body.is-hidden-frameless {
+    --window-buttons-width: calc(3 * (2 * 16px + 10px));
+}
+.workspace > :nth-child(n+3) {
+    order: 1;
+}
+.workspace > :nth-child(-n+2) {
+    order: 2;
+}
+.workspace > :nth-child(-n+1) {
+    order: 4;
+    border-left: var(--divider-width) solid var(--divider-color);
+    border-right: none;
+}
+.workspace > :nth-last-child(-n+2) {
+    order: 3;
+}
+.workspace-ribbon > .side-dock-actions { 
+    margin-top: var(--header-height);
+}
+/* left-sidebar toggle: keep visible at top of ribbon */
+.workspace-ribbon.mod-primary {
+    position: relative;
+    overflow: visible;
+}
+.is-hidden-frameless .sidebar-toggle-button.mod-primary.mod-left {
+    left: 0;
+    z-index: 10;
+    background-color: var(--titlebar-background);
+}
