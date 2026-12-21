@@ -3,17 +3,16 @@ message: "Vui lòng sử dụng thông tin sau khi trích dẫn hồ sơ nghiên
 title: "Hồ sơ kiến nghị chính sách nghĩa vụ quân sự và nghĩa vụ tham gia Công an nhân dân"
 authors:
   - alias: "Người kiến nghị"
-version: v1.1.0
-date-released: "2026-12-18"
+version: v1.1.1
 repository-code: https://github.com/elvisisvan/vietnam-conscription-policy
-url: https://github.com/elvisisvan/vietnam-conscription-policy/releases/tag/v1.1.0
+url: https://github.com/elvisisvan/vietnam-conscription-policy
 type: dataset
 abstract: >-
   Hồ sơ nghiên cứu chính sách độc lập về nghĩa vụ quân sự và nghĩa vụ tham gia
-  Công an nhân dân tại Việt Nam. Bản v1.1.0 mở rộng phân tích điều kiện tuyển chọn,
-  nguyện vọng và động lực, công bằng xã hội, tương thích năng lực với nhu cầu
-  quốc gia, các phương án tuyển chọn kết hợp và phương pháp khảo sát; kèm tài
-  nguyên bổ trợ phục vụ nghiên cứu và trình bày nguyện vọng.
+  Công an nhân dân tại Việt Nam. Bản v1.1.1 kế thừa phân tích điều kiện tuyển chọn,
+  nguyện vọng, động lực, công bằng xã hội và tương thích năng lực với nhu cầu
+  quốc gia, đính chính và cập nhật căn cứ pháp lý, hoàn thiện phương pháp khảo sát,
+  hai biểu mẫu nghiên cứu và 14 mẫu đơn trình bày nguyện vọng hoặc đề nghị hướng dẫn.
 keywords:
   - nghĩa vụ quân sự
   - nghĩa vụ tham gia Công an nhân dân
@@ -31,7 +30,6 @@ preferred-citation:
   authors:
     - alias: "Người kiến nghị"
   title: "Hồ sơ kiến nghị chính sách nghĩa vụ quân sự và nghĩa vụ tham gia Công an nhân dân"
-  version: v1.1.0
+  version: v1.1.1
   year: 2026
-  date-released: "2026-12-18"
-  url: https://github.com/elvisisvan/vietnam-conscription-policy/releases/tag/v1.1.0
+  url: https://github.com/elvisisvan/vietnam-conscription-policy

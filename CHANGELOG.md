@@ -1,5 +1,36 @@
 # Lịch sử xuất bản
 
+## [v1.1.1] — Đính chính và hoàn thiện
+
+Hoàn thiện tài liệu ngày 21/12/2026 (giờ Việt Nam).
+
+### Đính chính biên tập
+
+- Sửa mục trùng số 6.5 thành 6.6 và cập nhật bảng đối chiếu, thông tin ấn bản, tên chuẩn của gói tài nguyên.
+- Cập nhật DOI tham chiếu [28] thành liên kết có thể truy cập, bổ sung thông tin thư mục và DOI cho [11].
+
+### Bổ sung căn cứ pháp lý
+
+- Cập nhật căn cứ tuyển chọn quân đội, phân loại và giám định sức khỏe, thẩm quyền gọi, tạm hoãn, miễn, khiếu nại và quy trình nghĩa vụ CAND. Bổ sung tham chiếu [29–38].
+- Bổ sung căn cứ bảo vệ dữ liệu cá nhân, hướng dẫn phân tách dữ liệu nghiên cứu và thủ tục hành chính, làm rõ giới hạn pháp lý của ghi nhận nguyện vọng và mô hình chính sách giả định.
+
+### Hoàn thiện tài nguyên nghiên cứu
+
+- E01 có nhóm khảo sát, câu hỏi W04 độc lập, bốn câu công bằng, ô lựa chọn, hướng dẫn mã hóa và xử lý dữ liệu thiếu.
+- F01 có trường thông tin, xác nhận, tiếp nhận, thông tin bảo mật và lựa chọn đồng ý nghiên cứu riêng.
+- Rà soát 14 mẫu D01–D14 về thẩm quyền, nội dung, khả năng chỉnh sửa, in và bảo vệ thông tin. Bổ sung D14 để trình bày tổng hợp nguyện vọng phục vụ theo năng lực, đề nghị hướng dẫn giám định sức khỏe và xem xét tạm hoãn hoặc miễn theo căn cứ luật định. Cập nhật hướng dẫn sử dụng.
+
+### Cải thiện định dạng và khả năng truy cập
+
+- Kết xuất PDF từ DOCX, cập nhật số trang các danh mục và kiểm tra liên kết nội bộ, hình, bảng, mã QR.
+- Bổ sung bản nguồn Markdown đầy đủ với hình tương đối, gói ZIP bổ trợ gồm 16 biểu mẫu và bảng SHA-256.
+- Tối ưu các tài nguyên OOXML không sử dụng trong E01 và F01.
+
+### Bảo toàn nội dung của các ấn bản trước
+
+- Giữ 13 chương, 17 hình, 31 bảng phân tích, 28 tài liệu tham chiếu ban đầu và phụ lục A–G. Tiếp nối đánh số tài liệu tham chiếu đến [38].
+- Giữ nguyên các tệp, checksum và lịch sử của v1.0.0 và v1.1.0. Thông tin phát hành được tra cứu tại [GitHub Releases](https://github.com/elvisisvan/vietnam-conscription-policy/releases).
+
 ## [v1.1.0](https://github.com/elvisisvan/vietnam-conscription-policy/releases/tag/v1.1.0) – 18/12/2026 (giờ Việt Nam)
 
 ### Nội dung nghiên cứu
