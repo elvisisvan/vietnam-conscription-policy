@@ -9,11 +9,19 @@ repository-code: https://github.com/elvisisvan/vietnam-conscription-policy
 url: https://github.com/elvisisvan/vietnam-conscription-policy/releases/tag/v1.1.0
 type: dataset
 abstract: >-
+<<<<<<< Updated upstream
   Hồ sơ nghiên cứu chính sách độc lập về nghĩa vụ quân sự và nghĩa vụ tham gia
   Công an nhân dân tại Việt Nam. Bản v1.1.0 mở rộng phân tích điều kiện tuyển chọn,
   nguyện vọng và động lực, công bằng xã hội, tương thích năng lực với nhu cầu
   quốc gia, các phương án tuyển chọn kết hợp và phương pháp khảo sát; kèm tài
   nguyên bổ trợ phục vụ nghiên cứu và trình bày nguyện vọng.
+=======
+  Công trình nghiên cứu tài liệu và kiến nghị chính sách độc lập về nghĩa vụ quân sự
+  và nghĩa vụ tham gia Công an nhân dân tại Việt Nam. Hồ sơ phân tích điều kiện
+  tuyển chọn, chi phí cơ hội, nguyện vọng, động lực và công bằng xã hội, đề xuất
+  mô hình nghĩa vụ quốc gia đa lĩnh vực cùng khung năng lực – nguyện vọng – nhu cầu
+  quốc gia. Bộ tài nguyên đi kèm gồm hai biểu mẫu nghiên cứu và 14 mẫu đơn.
+>>>>>>> Stashed changes
 keywords:
   - nghĩa vụ quân sự
   - nghĩa vụ tham gia Công an nhân dân
